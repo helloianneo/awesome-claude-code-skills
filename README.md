@@ -153,6 +153,7 @@ npx skills list
 | [Superpowers - Parallel Agents](https://github.com/obra/superpowers) | obra | 强推 | 多个子 Agent 并行执行独立任务 | `npx skills add obra/superpowers@dispatching-parallel-agents` |
 | [Superpowers - Plan Mode](https://github.com/obra/superpowers) | obra | 强推 | 先规划再执行，防止 AI 乱改代码 | `npx skills add obra/superpowers@writing-plans` |
 | [Superpowers - Git Worktrees](https://github.com/obra/superpowers) | obra | 好用 | 隔离工作区，不影响主分支 | `npx skills add obra/superpowers@using-git-worktrees` |
+| [Tivrin Job Search & ATS](https://github.com/Tivrin/tivrin-claude-cursor-skills) | Tivrin | 实用 | 零鉴权 MCP 查询 600,000+ 雇主直招岗位、明示薪资基准与 ATS 简历诊断 | `npx skills add Tivrin/tivrin-claude-cursor-skills` |
 
 ---
 
