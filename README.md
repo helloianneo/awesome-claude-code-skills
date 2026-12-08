@@ -82,6 +82,7 @@ npx skills list
 | [Brand Guidelines](https://github.com/anthropics/claude-code) | Anthropic | 好用 | Anthropic 官方品牌规范（色 / 字 / 视觉） | `npx claude skills add brand-guidelines` |
 | [Canvas Design](https://github.com/anthropics/claude-code) | Anthropic | 好用 | 生成海报 / 插画，输出 PNG / PDF | `npx claude skills add canvas-design` |
 | [SuperKit UI/UX](https://skillsmp.com/skills/pixel-process-ug-superkit-agents-templates-skills-ui-ux-pro-max-skill-md) | Pixel Process UG | 好用 | 50+ 风格 / 97 色板 / 57 字体配对 | `npx skills add Pixel-Process-UG/superkit-agents` |
+| [Mint Three.js Skills](https://github.com/mintdotgg/mint-threejs-skills) | Mint | 好用 | MIT 开源 Three.js / React Three Fiber 3D 场景、PBR 光照、GLB 加载与性能调试技能包 | `npx skills add mintdotgg/mint-threejs-skills` |
 | [TypeUI Design Skills](https://www.typeui.sh/design-skills) | TypeUI | 可选 | 手工 skill 文件，复现特定视觉风格 | `npx typeui.sh pull [name]` |
 | [Design.md Generator](https://github.com/google-labs-code/stitch-skills) | Google Labs | 好用 | 分析项目 → 自动生成 DESIGN.md 设计规范 | `npx skills add google-labs-code/stitch-skills@design-md` |
 | [Brainstorming](https://github.com/obra/superpowers) | obra | 强推 | 验证设计方案后才允许写代码，防止 AI 乱写 | `npx skills add obra/superpowers@brainstorming` |
