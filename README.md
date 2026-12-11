@@ -153,6 +153,7 @@ npx skills list
 | [Superpowers - Parallel Agents](https://github.com/obra/superpowers) | obra | 强推 | 多个子 Agent 并行执行独立任务 | `npx skills add obra/superpowers@dispatching-parallel-agents` |
 | [Superpowers - Plan Mode](https://github.com/obra/superpowers) | obra | 强推 | 先规划再执行，防止 AI 乱改代码 | `npx skills add obra/superpowers@writing-plans` |
 | [Superpowers - Git Worktrees](https://github.com/obra/superpowers) | obra | 好用 | 隔离工作区，不影响主分支 | `npx skills add obra/superpowers@using-git-worktrees` |
+| [cocomem](https://github.com/cocoindex-io/cocomem) | CocoIndex | 可选 | 在本地全文搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话日志：对磁盘上已有的日志建 SQLite FTS5 索引，不调用模型、不上传数据；提供 CLI 和 stdio MCP 服务器 | `uv tool install cocomem && cocomem init` |
 
 ---
 
