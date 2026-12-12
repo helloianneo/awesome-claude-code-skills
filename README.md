@@ -177,6 +177,8 @@ npx skills list
 | **LobeHub Skills** | 232+ skills 的可视化浏览 | [lobehub.com/skills](https://lobehub.com/skills) |
 | **hotkeys.design** | 设计师向的 Skill 导航站 | [hotkeys.design](https://hotkeys.design) |
 | **awesomeskills.dev** | 跨平台 Agent Skill 目录 | [awesomeskills.dev](https://awesomeskills.dev) |
+| **Awesome MCP & Skills** | 开源 MCP/Skill 目录 + `mcp-ledger-blitz` 清单检查与 158 个分发列表 | [GitHub](https://github.com/FlicLabs/awesome-mcp-and-skills) |
+| **MCPMails Open Directory** | 免费开放 MCP & Agent Skills 导航站（支持 GitHub 一键抓取、JSON/llms.txt 与徽章） | [mcpmails.com/directory](https://mcpmails.com/directory) |
 
 ---
 
