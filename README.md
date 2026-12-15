@@ -140,6 +140,7 @@ npx skills list
 |-------|------|------|--------|------|
 | [Superpowers](https://github.com/obra/superpowers) | obra | 必装 | TDD / 并行 Agent / 代码审查 / Git 工作流，一套全有 | `npx skills add obra/superpowers` |
 | [Code Review](https://skills.sh/supercent-io/skills-template/code-review) | Supercent | 强推 | 自动代码审查（注释 / 测试 / 类型 / 质量） | `npx skills add supercent-io/skills-template@code-review` |
+| [cocoindex-code (ccc)](https://github.com/cocoindex-io/cocoindex-code) | CocoIndex | 可选 | 基于 AST 的语义代码搜索：tree-sitter 按语法切分代码，本地或云端模型生成向量存入 sqlite-vec，增量重建索引；可找出仓库里的相似代码；提供 `ccc` CLI、Skill 和 stdio MCP 服务器 | `uv tool install --upgrade 'cocoindex-code[full]' && npx skills add cocoindex-io/cocoindex-code@ccc` |
 
 ---
 
