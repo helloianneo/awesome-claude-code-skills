@@ -84,6 +84,7 @@ npx skills list
 | [SuperKit UI/UX](https://skillsmp.com/skills/pixel-process-ug-superkit-agents-templates-skills-ui-ux-pro-max-skill-md) | Pixel Process UG | 好用 | 50+ 风格 / 97 色板 / 57 字体配对 | `npx skills add Pixel-Process-UG/superkit-agents` |
 | [TypeUI Design Skills](https://www.typeui.sh/design-skills) | TypeUI | 可选 | 手工 skill 文件，复现特定视觉风格 | `npx typeui.sh pull [name]` |
 | [Design.md Generator](https://github.com/google-labs-code/stitch-skills) | Google Labs | 好用 | 分析项目 → 自动生成 DESIGN.md 设计规范 | `npx skills add google-labs-code/stitch-skills@design-md` |
+| [StarVeil Comic Skills](https://github.com/gdfsdjj145/starveil-comic-skill) | StarVeil (MIT) | 好用 | 6 套开源漫画 Skill（5 套纯离线：Git 更新转 4 格条漫 / 分镜编排 / 0..1 拉框修气泡 / 6 语翻译 / 游戏过场） | `npx skills add gdfsdjj145/starveil-comic-skill` |
 | [Brainstorming](https://github.com/obra/superpowers) | obra | 强推 | 验证设计方案后才允许写代码，防止 AI 乱写 | `npx skills add obra/superpowers@brainstorming` |
 
 ---
