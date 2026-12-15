@@ -140,6 +140,7 @@ npx skills list
 |-------|------|------|--------|------|
 | [Superpowers](https://github.com/obra/superpowers) | obra | 必装 | TDD / 并行 Agent / 代码审查 / Git 工作流，一套全有 | `npx skills add obra/superpowers` |
 | [Code Review](https://skills.sh/supercent-io/skills-template/code-review) | Supercent | 强推 | 自动代码审查（注释 / 测试 / 类型 / 质量） | `npx skills add supercent-io/skills-template@code-review` |
+| [oncall-skills](https://github.com/aniketatgithub/oncall-skills) | aniketatgithub | 好用 | 上线前变更安全检查：100+ 条确定性规则审 K8s/配置/Terraform diff，附公开 eval 与误报率 | `npx skills add aniketatgithub/oncall-skills@change-safety` |
 
 ---
 
