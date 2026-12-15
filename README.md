@@ -84,6 +84,7 @@ npx skills list
 | [SuperKit UI/UX](https://skillsmp.com/skills/pixel-process-ug-superkit-agents-templates-skills-ui-ux-pro-max-skill-md) | Pixel Process UG | 好用 | 50+ 风格 / 97 色板 / 57 字体配对 | `npx skills add Pixel-Process-UG/superkit-agents` |
 | [TypeUI Design Skills](https://www.typeui.sh/design-skills) | TypeUI | 可选 | 手工 skill 文件，复现特定视觉风格 | `npx typeui.sh pull [name]` |
 | [Design.md Generator](https://github.com/google-labs-code/stitch-skills) | Google Labs | 好用 | 分析项目 → 自动生成 DESIGN.md 设计规范 | `npx skills add google-labs-code/stitch-skills@design-md` |
+| [Character Turnaround Skills](https://github.com/gdfsdjj145/character-turnaround-skill) | Character Turnaround (MIT) | 好用 | 3 套开源角色三视图与 AI 视频角色锁脸 Skill（2 套纯离线：正交三视图提示词 / Kling·Seedance·Vidu 多视图槽位锁定）+ 112 套 19 图角色包远程 MCP（8 套免 Key 免费） | `npx skills add gdfsdjj145/character-turnaround-skill` |
 | [Brainstorming](https://github.com/obra/superpowers) | obra | 强推 | 验证设计方案后才允许写代码，防止 AI 乱写 | `npx skills add obra/superpowers@brainstorming` |
 
 ---
