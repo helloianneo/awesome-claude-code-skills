@@ -153,6 +153,7 @@ npx skills list
 | [Superpowers - Parallel Agents](https://github.com/obra/superpowers) | obra | 强推 | 多个子 Agent 并行执行独立任务 | `npx skills add obra/superpowers@dispatching-parallel-agents` |
 | [Superpowers - Plan Mode](https://github.com/obra/superpowers) | obra | 强推 | 先规划再执行，防止 AI 乱改代码 | `npx skills add obra/superpowers@writing-plans` |
 | [Superpowers - Git Worktrees](https://github.com/obra/superpowers) | obra | 好用 | 隔离工作区，不影响主分支 | `npx skills add obra/superpowers@using-git-worktrees` |
+| [JOps for Jenkins](https://github.com/PerrinYong/jops-for-jenkins) | PerrinYong | 好用 | 面向 AI Agent 的 Jenkins CI/CD 工程 Skill 与零依赖 Go CLI：流水线搭建、队列 404 构建找回、百 MB 日志有界诊断与配置防漂移核验 | `npx skills add PerrinYong/jops-for-jenkins@jops-for-jenkins` |
 
 ---
 
