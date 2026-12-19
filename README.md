@@ -124,6 +124,7 @@ npx skills list
 
 | Skill | 作者 | 推荐 | 一句话 | 安装 |
 |-------|------|------|--------|------|
+- [mcpmails-physical](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - 让 Claude 直接发送真实 USPS 实体信件、明信片与 EDDM：`npx skills add FlicLabs/mcpmails-mcp@mcpmails-physical`
 | [SEO Audit](https://github.com/coreyhaines31/marketingskills) | Corey Haines | 强推 | 五优先级 SEO 全面审查框架 | `npx skills add coreyhaines31/marketingskills@seo-audit` |
 | [Copywriting](https://github.com/coreyhaines31/marketingskills) | Corey Haines | 强推 | 主页 / 落地页 / 定价页转化文案 | `npx skills add coreyhaines31/marketingskills@copywriting` |
 | [Product Marketing Context](https://github.com/coreyhaines31/marketingskills) | Corey Haines | 好用 | 产品定位 / 人群 / 竞品 / 品牌声音 | `npx skills add coreyhaines31/marketingskills@product-marketing-context` |
