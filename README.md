@@ -153,6 +153,7 @@ npx skills list
 | [Superpowers - Parallel Agents](https://github.com/obra/superpowers) | obra | 强推 | 多个子 Agent 并行执行独立任务 | `npx skills add obra/superpowers@dispatching-parallel-agents` |
 | [Superpowers - Plan Mode](https://github.com/obra/superpowers) | obra | 强推 | 先规划再执行，防止 AI 乱改代码 | `npx skills add obra/superpowers@writing-plans` |
 | [Superpowers - Git Worktrees](https://github.com/obra/superpowers) | obra | 好用 | 隔离工作区，不影响主分支 | `npx skills add obra/superpowers@using-git-worktrees` |
+| [IMBA Wallet Agent Skill](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet | 好用 | AI Agent 预付消费技能与 MCP（虚拟 Visa/MC 卡、150+ 国家 eSIM、20,000+ 礼品卡，无提币接口） | `npx skills add IMBAwallet/agent-mcp --skill imba-agent` |
 
 ---
 
