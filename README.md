@@ -132,6 +132,8 @@ npx skills list
 
 ---
 
+| [supaseo-mcp](https://github.com/Learnmore-smart/supaseo-mcp) | Learnmore-smart | ⭐⭐⭐⭐⭐ | 开源（MIT）GEO/SEO 技术体检 MCP 服务器：零 API 密钥本地检测 16 个 AI 爬虫 robots.txt、llms.txt、Sitemap 与 SSR Meta/JSON-LD，并可选接入 SupaSEO 云端 AI 引用追踪 | `npx -y supaseo-mcp` |
+
 ## 代码质量
 
 代码审查、测试、调试。
