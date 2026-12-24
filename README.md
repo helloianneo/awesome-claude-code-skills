@@ -84,6 +84,7 @@ npx skills list
 | [SuperKit UI/UX](https://skillsmp.com/skills/pixel-process-ug-superkit-agents-templates-skills-ui-ux-pro-max-skill-md) | Pixel Process UG | 好用 | 50+ 风格 / 97 色板 / 57 字体配对 | `npx skills add Pixel-Process-UG/superkit-agents` |
 | [TypeUI Design Skills](https://www.typeui.sh/design-skills) | TypeUI | 可选 | 手工 skill 文件，复现特定视觉风格 | `npx typeui.sh pull [name]` |
 | [Design.md Generator](https://github.com/google-labs-code/stitch-skills) | Google Labs | 好用 | 分析项目 → 自动生成 DESIGN.md 设计规范 | `npx skills add google-labs-code/stitch-skills@design-md` |
+| [Claude Design Skills](https://github.com/xxrenzhe/claude-design-skills) | xxrenzhe | 可选 | 6 套 MIT 前端校验与多页落地技能（双宽验收 / 存量项目防破坏重构 / 定价到注册闭环，含 React + Tailwind v4 起步组件） | `npx skills add xxrenzhe/claude-design-skills` |
 | [Brainstorming](https://github.com/obra/superpowers) | obra | 强推 | 验证设计方案后才允许写代码，防止 AI 乱写 | `npx skills add obra/superpowers@brainstorming` |
 
 ---
