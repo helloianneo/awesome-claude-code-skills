@@ -129,7 +129,7 @@ npx skills list
 | [Product Marketing Context](https://github.com/coreyhaines31/marketingskills) | Corey Haines | 好用 | 产品定位 / 人群 / 竞品 / 品牌声音 | `npx skills add coreyhaines31/marketingskills@product-marketing-context` |
 | [Pricing Strategy](https://github.com/coreyhaines31/marketingskills) | Corey Haines | 好用 | SaaS 定价设计与竞品对比框架 | `npx skills add coreyhaines31/marketingskills@pricing-strategy` |
 | [Twitter Automation](https://github.com/inferen-sh/skills) | inference.sh | 可选 | 推文 / 点赞 / 转推 / DM，9 个命令 | `npx skills add inferen-sh/skills@twitter-automation` |
-| [XHS Cover & Title (85 Formulas)](https://github.com/ahang008/ah-xhs-cover-title) | ahang008 | 好用 | 85 套实测小红书封面排版与标题结构公式 Skill（190+ Star） | `npx skills add ahang008/ah-xhs-cover-title` |
+| [XHS Cover & Title (85 Formulas)](https://github.com/ahang008/ah-xhs-cover-title) | ahang008 | 好用 | 短视频封面三行文案与标题生成，基于 85 条案例公式路由匹配 | `npx skills add ahang008/ah-xhs-cover-title` |
 
 ---
 
