@@ -177,9 +177,9 @@ npx skills list
 | **LobeHub Skills** | 232+ skills 的可视化浏览 | [lobehub.com/skills](https://lobehub.com/skills) |
 | **hotkeys.design** | 设计师向的 Skill 导航站 | [hotkeys.design](https://hotkeys.design) |
 | **awesomeskills.dev** | 跨平台 Agent Skill 目录 | [awesomeskills.dev](https://awesomeskills.dev) |
+| **FlagOS Skills** | FlagOS 官方异构 AI 芯片技能集，涵盖算子生成、模型迁移与推理评测 | [GitHub](https://github.com/flagos-ai/skills) |
 
 ---
-
 ## 怎么选 Skill
 
 装太多 Skill 反而会让 Claude Code 变慢或行为混乱。建议：
